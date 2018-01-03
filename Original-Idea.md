@@ -36,7 +36,9 @@ phase in the end repeatedly iterates over the data in order to train a network
 on it. 
 
 In the previous paragraph I cheated a little:
+
 > transforming that data into a *proper* numeric form
+
 Actually, we sometimes can't do that without first iterating over all of the
 data in order to get some statistics of it. The pipelines that we build can't
 always go just from data source directly to training. Sometimes it has to lead
